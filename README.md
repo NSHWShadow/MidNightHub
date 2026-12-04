@@ -31,6 +31,7 @@ This project was created and is maintained by the **NSHW Team**.
 >
 > - **Developer:** @draken13br
 >   Discord ID: `1222501858120306718`
+>
 
 ---
 
