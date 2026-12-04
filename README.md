@@ -25,13 +25,11 @@ This project was created and is maintained by the **NSHW Team**.
 > - **Founder:** @nshwshadow  
 >   Discord ID: `904685000983736341`
 >
->
 > - **Developer leader:** @pocoyo.js  
 >   Discord ID: `1247963459602350080`
 >
 > - **Developer:** @draken13br
 >   Discord ID: `1222501858120306718`
->
 
 ---
 
