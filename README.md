@@ -25,8 +25,6 @@ This project was created and is maintained by the **NSHW Team**.
 > - **Founder:** @nshwshadow  
 >   Discord ID: `904685000983736341`
 >
-> - **Developer:** @peter5887  
->   Discord ID: `1155283308415045662`
 >
 > - **Developer leader Developer:** @pocoyo.js  
 >   Discord ID: `1247963459602350080`
